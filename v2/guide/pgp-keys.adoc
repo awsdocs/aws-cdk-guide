@@ -28,6 +28,144 @@ These keys should be used to validate current releases of the {aws} CDK and jsii
 |===
 
 |Key ID:
+|0x52471B02F32A0964
+
+|Type:
+|RSA
+
+|Size:
+|4096/4096
+
+|Created:
+|2026-07-01
+
+|Expires:
+|2030-06-30
+
+|User ID:
+|{aws} Cloud Development Kit <aws-cdk@amazon.com>
+
+|Key fingerprint:
+|3370 871E 4912 4E4D B0E1 9C01 5247 1B02 F32A 0964
+|===
+
+Select the "Copy" icon to copy the following OpenPGP key:
+
+[source,none,subs="verbatim,attributes"]
+----
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mQINBGpFPm0BEACqTR678GgSqNvHE9e6en/RN1J1WPVv8rxwhdIXw3iK502+xPfY
+MGlwJ/f9oS/3YfaTwl1gOPz6VAL71YDqoJgudeOgSN7dsoruX0Gj0f3rzWOviA1l
+V6YNyBVSBrXJRetgKHVCZBwDnpBn7SJzMhJfu+vB7wGuNc5jJPUB7C1MxzRVdAhF
+OeCw7JB41jhYkqj7aJDkYluKKbAkctp34TqUlzx1TKzYECb0v+6HcWmbnrAI5yt2
+ATRUed9oZIYGN/3dNl1aniHOSDQ5MGneee3ms/csfB/oFhUVE2KrzGpqx3/Hqn/K
+TWU1YCtNXsO9N8GjtvhCQCklTNoQQhlXFol5aamliQhMRHPq2TdO82+j2Ik3HO+1
+kPscYxuqwuroHsw92a++wpAap/zMVZXCnNRs02NWIv6vDL0U0qTAILjiVd46YbXz
+4qbxfaoO79uDYHvXtDMkx11anGnQSmXKXEr52NcBNREANQGdbg4tD5Shd4OH8u2N
+E49gRlAH8mrvje37isYsPdlmYU1wpt5hr+n65c4SSxg10jEqYcI1v3jz+y+KLD0L
+oTGyuboOdNmQ7dY7Lm0LuDdABwoDzx5HD44eTdSzl5M7ls6EVlvDGom+mGkRBE4E
+98bA46KmL25KnyOSvyB/1u/pxAIft5GQLNiKxSONz8Q0iXMcs+AKLuHCkQARAQAB
+tC5BV1MgQ2xvdWQgRGV2ZWxvcG1lbnQgS2l0IDxhd3MtY2RrQGFtYXpvbi5jb20+
+iQJXBBMBCABBFiEEM3CHHkkSTk2w4ZwBUkcbAvMqCWQFAmpFPm0CGy8FCQeEzgAF
+CwkIBwICIgIGFQoJCAsCBBYCAwECHgcCF4AACgkQUkcbAvMqCWT6gQ/9HjfFO4pP
+iwjEA/qtrep9S2THJhEBIa36VEgnrCHd+Rxdt8f4lU0iteCMCQDbSspaO6pL8hXu
+VqKkG0k/4WnSnv1TyutyFuLfiX9/QXvrVnXTSAG1u/wDIoJRTIUAqx7CzNHUMyK6
+7j5O59ABNN5Ob1UmKY15NJjupaNtDmqCMRdQOGuD/Y5n5GYCBQ3F6o27kaYNqHTu
+zQZIcwjMVTFo3tBxTZrTs1a+LhHkkz+cddrDvtKb5m5ydjIG3O4s6/vnMjxm6VwN
+3FzFo+Mjr9jYLmOZQEM4lS6JJsmbw5c2KFED87sRdkrq+xTnZvt1Z2+fXvlke+rv
+DS7n1s7mU7MQHTnbaM4wDIz3PCxaXdO3xbYwJqGRDwK5/JR+JxjB9VWrKDfPlki3
+EVcjNUNTta32qkhscl1w9QOOKJm+0HTcIkSzPb8/Dj3KGI36uddueJ8ZeGpOj2ph
+bn6HlQqtYrgYGCdM9Av5Sem7GFoPRfq4VelGTQ/H1AOzxmCt4ngUnfNrmG3eoNjt
+U57lWSP6YeAjMTSS4G+dTgqL/G4j+edvFBOBn21rpqyh1afPMwugAjXvw52X5Ppr
+/9z8Ggt1/tukV+NQRJq1V1w/61FbMfh0lMQjxpHJEWVJkxRdm78w115SV06JDvR2
+w0VpUah9Z51/EhA3SMs4eI4+4h4uII/yOlE=
+=gEBc
+-----END PGP PUBLIC KEY BLOCK-----
+----
+
+[#jsii-pgp-key]
+=== jsii OpenPGP key
+
+[cols="1,1"]
+|===
+
+|Key ID:
+|0x38BBD06E7606F9F5
+
+|Type:
+|RSA
+
+|Size:
+|4096/4096
+
+|Created:
+|2026-11-05
+
+|Expires:
+|2030-11-04
+
+|User ID:
+|{aws} JSII Team <aws-jsii@amazon.com>
+
+|Key fingerprint:
+|633A 0F8F 475C 94A4 A5E5 4F26 38BB D06E 7606 F9F5
+|===
+
+Select the "Copy" icon to copy the following OpenPGP key:
+
+[source,none,subs="verbatim,attributes"]
+----
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mQINBGrssckBEAC76AYUiM0VtXqpszCj36knthTAM+km4/Auf/781baIf4xMISK8
+q1iqoeKAzxARvMZ/d96820jgB41Sr9s/NZwj0nsCwEly5Psy2hZg/wrZ+qQpessn
+pe1uJsBzmFiV0GzDyDEig10Zu+gnPBdq/EBJzzUO/T6GYOpSxIXU7yoL4N2ehC7+
+EmNcoyAundQsQTdMBijbftU1ntI/Pj4RmOr13vu2Lq4nVTIOoCW/PX96/6LtLNtH
+dyUbcFXubc020SW0h4ZpdgB1HFvog+2mckFdecUQ5BapiSH5DQcYsCsiV0sFxMsU
+aYEgwA45UjtkEJe7XvVIfGc39w14l5aNTc4bwys6bxs3VZfdmjRMeGD+8AU02jyA
+tlogefjCIo4B8GwSoESskzN4pw7vQscK7QOtlQ7milVK0/bwGSN9AqUZzCLw6i4W
+x901bphJAIVpFQAiBgHqhtM3/K2dMVYTwHjdUQDS7srUCivfJ+aDirdD2+KY728h
+de5UJXb4HyITDKew7+US2BoCneMdFYnw0ijp4l6pzGIGwed7BYuzBMoRkZXEUNsR
+KaCqIlrFLmIZ0tiFjP3Ly0aILQxaa2m/WKLjaSRkv3ZekamuoiblOMMaweZrwEu/
+eMkBjIkD087YsCHWgdGD/jGiyqE921tZEgm9wzOLTxhsP3q5OZwDvrNeqQARAQAB
+tCNBV1MgSlNJSSBUZWFtIDxhd3MtanNpaUBhbWF6b24uY29tPokCVwQTAQgAQRYh
+BGM6D49HXJSkpeVPJji70G52Bvn1BQJq7LHJAhsvBQkHhM4ABQsJCAcCAiICBhUK
+CQgLAgQWAgMBAh4HAheAAAoJEDi70G52Bvn1qDkQAJH+xDiJ/B96dG4y+skZeH40
+CX2B86S3LokG9XUna8lkCObknclIl7fYBMOXBLuOTVaQ98qP7T8k2eCfnNCtID4t
+B3OZ+ltDi3tTmttTA04xImttEff/tmZsyUR8dfdksOM86EurilQBXJsLdg9bmDuM
+xCr8uBXZPKNKtG1jNm1vqutZRBv70VAK2xi6/qNzZCMKNwlaN8M52+QvyAsr91ME
+9kXNc22iWtzbn6yW2j2lbsC9DuPDtOr3QbSiv+YSnWSQjweAiI6jqLLRM7+LIvca
+1Wcbfp68mDokMiFiB8v4BcVdidZlpjcLGtoVgududMM4xPzS2XYVdOGaE+bKt7wR
+SOFDGtrZ8R0QA3XhQjgttVuRcgRS93WsbnJ6ofUS3bGv/R9p5+LZd2WQmTdrpjv0
+eQMepOx+mKXcoNSbhwk5Q0bLozbP4b6vEnZvE0sgsGVyjCBYqeuZLAYk0LWEIQin
+FVC+ReKRs6JinS5lSkPbix1G8QXEKzatmYq6X8JPp8GTR9Z1ppcnPgBjUkodvwnm
++7pE4vfYvjR76ceAet74nGrQtQgbTMEgevgAiaK+NFFlfctzlpvGv1oRZzG6x8ne
+4TdqWF66FOZY5t6GefSFhNZEqDZJzKhwO+cB+5EtMQmezsPY3qVJ5vEsuovOqAaB
+1PPg+fIL5FPr5fBOWgMn
+=vo55
+-----END PGP PUBLIC KEY BLOCK-----
+----
+
+[#pgp-keys-expired]
+== Historical keys
+
+These keys may be used to validate releases of the {aws} CDK before 2026-07-01 and jsii before 2026-11-05.
+
+[IMPORTANT]
+====
+
+New keys are created before the previous ones expire. As a result, at any given moment in time, more than one key may be valid. Keys are used to sign artifacts starting the day they are created, so use the more recently-issued key where keys' validity overlaps.
+
+====
+
+[#cdk-pgp-key-2022-07-05]
+=== {aws} CDK OpenPGP key (2022-07-05)
+
+[cols="1,1"]
+|===
+
+|Key ID:
 |0x42B9CF2286CD987A
 
 |Type:
@@ -84,8 +222,8 @@ yq4=
 -----END PGP PUBLIC KEY BLOCK-----
 ----
 
-[#jsii-pgp-key]
-=== jsii OpenPGP key
+[#jsii-pgp-key-2022-07-05]
+=== jsii OpenPGP key (2022-07-05)
 
 [cols="1,1"]
 |===
@@ -145,18 +283,6 @@ QWnL/+shuRtMH2geTjkev198Jgb5HyXFm4SyYtZferQROyliEhik
 =BuGv
 -----END PGP PUBLIC KEY BLOCK-----
 ----
-
-[#pgp-keys-expired]
-== Historical keys
-
-These keys may be used to validate releases of the {aws} CDK and jsii before 2022-07-05.
-
-[IMPORTANT]
-====
-
-New keys are created before the previous ones expire. As a result, at any given moment in time, more than one key may be valid. Keys are used to sign artifacts starting the day they are created, so use the more recently-issued key where keys' validity overlaps.
-
-====
 
 [#cdk-pgp-key-2022-04-07]
 === {aws} CDK OpenPGP key (2022-04-07)
